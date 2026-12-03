@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>写真単語リング</title>
+<meta name="description" content="撮った単語を表で見て、三択でテストできる単語帳">
+<meta name="theme-color" content="#f3f4f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="単語リング">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta property="og:type" content="website">
+<meta property="og:title" content="写真単語リング">
+<meta property="og:description" content="単語帳を撮るだけで、訳・パラフレーズ・例文つきの自分専用の単語帳に。間隔反復で復習もできるPWA。">
+<meta property="og:image" content="https://kentedobor.github.io/wordring/og.png">
+<meta property="og:url" content="https://kentedobor.github.io/wordring/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="app" id="app" aria-live="polite"><p class="note">読み込んでいます…</p></main>
+<nav class="tabs" aria-label="メイン">
+  <div>
+    <button class="tab" id="tab-list" type="button">一覧</button>
+    <button class="shoot" id="tab-add" type="button">＋ 写真</button>
+    <button class="tab" id="tab-quiz" type="button">テスト</button>
+  </div>
+  <input class="vh" id="pick-camera" type="file" accept="image/*" capture="environment" tabindex="-1" aria-label="カメラで撮影">
+  <input class="vh" id="pick-library" type="file" accept="image/*" multiple tabindex="-1" aria-label="写真を選ぶ">
+  <input class="vh" id="pick-import" type="file" accept="application/json,.json" tabindex="-1" aria-label="単語データを読み込む">
+</nav>
+
+<script type="module" src="app.js"></script>
+<noscript><p style="padding:16px">このアプリはJavaScriptを有効にしてお使いください。</p></noscript>
+</body>
+</html>
