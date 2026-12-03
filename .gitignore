@@ -1,0 +1,4 @@
+# Exported word lists are personal data
+wordring-*.json
+node_modules/
+.DS_Store
